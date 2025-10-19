@@ -1,0 +1,8 @@
+## Misleading Diagnostics
+|Serial number|Issue link|Symptom|Root cause|Exposure condition|Fix strategy|
+|   :---:   |    :---:   |   :---:   |     :---:    |     :---:    |    :---:   |
+|1|[ID: 2965](https://github.com/argotorg/solidity/issues/2965)|Misleading diagnostics|Parameter mismatch during overloaded function calls, failing to identify the actual error cause.|Calling an overloaded library function and passing a memory-type parameter.|Improved error message logic for member lookup failures.|
+|2|[ID: 4260](https://github.com/argotorg/solidity/issues/4260)|Misleading diagnostics|Failure to provide correct prompts when illegal types are used as parameters in public functions.|With ABIEncoderV2 enabled, a struct contains a mapping that can only exist in storage.|Corrected type logic in memory and calldata, adding checks for nested mappings.|
+|3|[ID: 5052](https://github.com/argotorg/solidity/issues/5052)|Misleading diagnostics|Constraint calculation for the byte count of hexadecimal literals fails.|Using a hexadecimal literal larger than 32 bytes.|Corrected hexadecimal numeric literal parsing logic.|
+|4|[ID: 5551](https://github.com/argotorg/solidity/issues/5551)|Misleading diagnostics|Implicit conversion error from literals to fixed-point number types.|Assigning the literal 0.10 to a ufixed8x2 type.|Corrected implicit conversion logic from rational numbers to fixed-point numbers and optimized its error messages.|
+|5|[ID: 11405](https://github.com/argotorg/solidity/issues/11405)|Misleading diagnostics|Error handling mechanism fails when catch clause parameters lack data locations.|Parameters lack explicit data location declarations.|Corrected data location handling logic for try-catch parameters.|
