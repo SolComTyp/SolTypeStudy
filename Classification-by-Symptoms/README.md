@@ -1,10 +1,10 @@
-The symptoms of the 146 typing-related bugs can be divided into six categories.
+The symptoms of the 151 typing-related bugs can be divided into six categories.
 
 Symptoms categories | Instance | Percentage
 |    :----    |      :---:     |    :---:    |
-Abort Without Diagnostic Message | 60 | 41.10%
-False Rejection | 58 | 39.73%
-Missed Errors | 12 | 8.22%
-Incorrect Output | 9 | 6.16%
-Misleading Diagnostics | 5 | 3.42%
-Hanging | 2 | 1.37%
+Abort Without Diagnostic Message | 62 | 41.06%
+False Rejection | 61 | 40.40%
+Missed Errors | 12 | 7.95%
+Incorrect Output | 9 | 5.96%
+Misleading Diagnostics | 5 | 3.31%
+Hanging | 2 | 1.32%
